@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 26, "column": 0}, "map": {"version":3,"sources":["file:///D:/Work/dm2/nextjs-samplesite1/src/sanity/client.ts"],"sourcesContent":["import { createClient } from \"next-sanity\";\r\n\r\nexport const client = createClient({\r\n  projectId: \"y4g483uv\",\r\n  dataset: \"production\",\r\n  apiVersion: \"2024-01-01\",\r\n  useCdn: false,\r\n});"],"names":[],"mappings":";;;AAAA;;AAEO,MAAM,SAAS,CAAA,GAAA,8KAAA,CAAA,eAAY,AAAD,EAAE;IACjC,WAAW;IACX,SAAS;IACT,YAAY;IACZ,QAAQ;AACV","debugId":null}}]
+}

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":["file:///D:/Work/dm2/nextjs-samplesite1/src/components/Modal.js"],"sourcesContent":["'use client';\r\n\r\nexport default function Modal({ isOpen, onClose, children }) {\r\n  if (!isOpen) return null;\r\n\r\n  return (\r\n    <div className=\"fixed inset-0 bg-black/50 flex items-center justify-center z-50\">\r\n      <div className=\"bg-white rounded-lg max-w-lg w-full p-6 relative\">\r\n        <button onClick={onClose} className=\"absolute top-4 right-4 text-lg font-bold\">&times;</button>\r\n        {children}\r\n      </div>\r\n    </div>\r\n  );\r\n}\r\n"],"names":[],"mappings":";;;;AAAA;;AAEe,SAAS,MAAM,KAA6B;QAA7B,EAAE,MAAM,EAAE,OAAO,EAAE,QAAQ,EAAE,GAA7B;IAC5B,IAAI,CAAC,QAAQ,OAAO;IAEpB,qBACE,6LAAC;QAAI,WAAU;kBACb,cAAA,6LAAC;YAAI,WAAU;;8BACb,6LAAC;oBAAO,SAAS;oBAAS,WAAU;8BAA2C;;;;;;gBAC9E;;;;;;;;;;;;AAIT;KAXwB","debugId":null}}]
+}
